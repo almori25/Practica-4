@@ -1,0 +1,67 @@
+/* estil_ex4.css */
+
+/* --- Punto 1: Tipografía del cuerpo --- */
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+/* --- Punto 2: Estilos de la tabla --- */
+table {
+    /* Borde doble para la tabla */
+    border: 3px double black;
+    /* Para el punto 3: unificar bordes */
+    border-collapse: collapse;
+    margin-top: 20px;
+    width: 100%; /* Opcional, para que ocupe el ancho */
+}
+
+/* Título de la tabla (caption) */
+caption {
+    /* Título arriba (por defecto) y a la derecha */
+    caption-side: top;
+    text-align: right;
+    padding-bottom: 5px;
+    font-weight: bold;
+}
+
+/* --- Punto 3: Estilos generales de celda --- */
+th, td {
+    /* Borde sólido y color de texto específico */
+    border: 1px solid black;
+    color: #380B61;
+    /* Espacio de 20px entre borde y contenido (padding) */
+    padding: 20px;
+}
+
+/* --- Punto 4: Celdas en negrita (encabezados) --- */
+th {
+    text-align: center; /* Texto centrado */
+    font-weight: bold;  /* Ya es negrita por defecto, pero se asegura */
+}
+
+/* --- Punto 5: Celdas normales (datos) --- */
+td {
+    text-align: right; /* Texto a la derecha */
+}
+
+/* --- Punto 6: Selectores de clase para los colores de la imagen --- */
+
+/* Clase para la primera celda (Azul Marino Muy Oscuro) */
+.celda-oscura {
+    background-color: #001A57;
+}
+
+/* Clase para el resto de la cabecera (Azul Brillante) */
+.cabecera-azul {
+    background-color: #00B0F0;
+}
+
+/* Clase para la primera columna de datos (Azul Medio/Acero) */
+.columna-lateral {
+    background-color: #5B9BD5;
+}
+
+/* Clase para la fila destacada (Azul Claro) */
+.fila-destacada {
+    background-color: #9DC3E6;
+}

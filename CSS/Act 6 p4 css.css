@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+/* BLOC TITOL */
+#titol {
+    text-align: center;
+    background: #1e3a5f;
+    color: white;
+    padding: 30px;
+}
+
+#titol img {
+    width: 250px;
+    margin-top: 20px;
+}
+
+/* INFORMACIÓ SISTEMA SOLAR */
+#informacio_SS {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+/* PLANETES */
+#planetes {
+    padding: 20px;
+    background: #e8eef7;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+#planetes ul {
+    list-style: square;
+}
+
+/* TAULES */
+#taules {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th,
+table td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background: #d0d8e0;
+}
+
+/* INFORMACIÓ DEL PLANETA */
+#informacio_P {
+    padding: 20px;
+    background: #e8eef7;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.galeria {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.galeria img {
+    width: 150px;
+    border-radius: 6px;
+}
+
+/* PEU */
+#peu {
+    text-align: center;
+    padding: 15px;
+    background: #1e3a5f;
+    color: white;
+    margin-top: 30px;
+}

@@ -1,0 +1,40 @@
+/* Cos de la pàgina */
+body {
+    font-family: monospace;
+}
+
+/* Taula */
+table {
+    caption-side: bottom;
+    border: 2px solid black;
+    background-color: #9FFD87;
+    border-collapse: collapse;
+}
+
+/* Cel·les */
+td,
+th {
+    border: 2px solid black;
+    color: #380B61;
+    padding: 15px;
+}
+
+/* Cel·la en negreta */
+th {
+    text-align: left;
+}
+
+/* Cel·la normal */
+td {
+    text-align: right;
+}
+
+/* Classe captaula */
+.captaula {
+    background-color: #5BFF33;
+}
+
+/* Classe filapati */
+.filapati {
+    text-align: center;
+}

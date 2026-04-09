@@ -1,0 +1,44 @@
+body{
+font-family: Arial, sans-serif;
+}
+
+table{
+border-collapse: collapse;
+margin-bottom: 30px;
+}
+
+td{
+border:1px solid gray;
+padding:5px 10px;
+width:150px;
+}
+
+/* TABLA FISICA */
+
+.fisic td:first-child{
+background-color:#ffc000;
+font-weight:bold;
+}
+
+.fisic td:last-child{
+background-color:#f3f19a;
+}
+
+
+/* TABLA ATMOSFERICA */
+
+.fila1 td{
+background-color:#e8b183;
+}
+
+.fila2 td:first-child{
+background-color:#d9d9d9;
+}
+
+.fila2 td:last-child{
+background-color:white;
+}
+
+.fila3 td{
+background-color:#e8b183;
+}
